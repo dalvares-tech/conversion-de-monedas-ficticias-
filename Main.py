@@ -5,6 +5,11 @@ def pesos_a_dolares():
     dolares = Pesos / Valor_dolar
     print(f"equivale a: {dolares:.2f} dolares")
 
+def dolares_a_pesos():
+    Dolares = float(input("ingresa la cantidad en dolares: "))  
+    pesos = Dolares * Valor_dolar
+    print(f"equivale a: {pesos:.2f} pesos")
+
 def main():
     while True:
         print("\n=== CONVERSOR DE MONEDAS FICTICIAS ==")
@@ -18,7 +23,7 @@ def main():
         if opcion == "1":
             pesos_a_dolares()
         elif opcion == "2":
-            pass
+            dolares_a_pesos()
         elif opcion == "3":
             pass
         elif opcion == "4":
@@ -30,4 +35,3 @@ def main():
             print("opcion no valida")
 if __name__ ==  "__main__":
     main()
-        
