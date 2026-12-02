@@ -9,6 +9,11 @@ def dolares_a_pesos():
     Dolares = float(input("ingresa la cantidad en dolares: "))  
     pesos = Dolares * Valor_dolar
     print(f"equivale a: {pesos:.2f} pesos")
+    
+def pesos_a_euros():
+    pesos = float(input("ingresa la cantidad en pesos: "))
+    euros = pesos / Valor_euro
+    print(f"equivale a: {euros:.2f} euros")
 
 def main():
     while True:
@@ -25,7 +30,7 @@ def main():
         elif opcion == "2":
             dolares_a_pesos()
         elif opcion == "3":
-            pass
+            pesos_a_euros()
         elif opcion == "4":
             pass
         elif opcion == "0":
