@@ -14,7 +14,10 @@ def pesos_a_euros():
     pesos = float(input("ingresa la cantidad en pesos: "))
     euros = pesos / Valor_euro
     print(f"equivale a: {euros:.2f} euros")
-
+def euros_a_pesos():
+    euros= float(input("ingrese la cantidad en euros: "))
+    pesos=  euros * Valor_euro
+    print(f"equivale a:{pesos:.2f} pesos")
 def main():
     while True:
         print("\n=== CONVERSOR DE MONEDAS FICTICIAS ==")
@@ -32,7 +35,7 @@ def main():
         elif opcion == "3":
             pesos_a_euros()
         elif opcion == "4":
-            pass
+            euros_a_pesos()
         elif opcion == "0":
             print("saliendo")
             break
